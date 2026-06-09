@@ -1,5 +1,5 @@
 # Pulse: Customer Success Analytics Dashboard
-
+![Pulse Dashboard](Pulse_Overview.png)
 A Power BI dashboard built to simulate how a SaaS company's Customer Success team 
 monitors portfolio health, tracks revenue retention, and identifies at-risk accounts.
 
